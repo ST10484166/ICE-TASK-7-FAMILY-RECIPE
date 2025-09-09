@@ -1,0 +1,85 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background: #1f60db; /* DRC flag blue */
+    color: #fff;
+    padding: 20px;
+    max-width: 850px;
+    margin: auto;
+  }
+  
+  /* Header */
+  header {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    background: #e6261f; /* DRC red */
+    border-radius: 12px;
+  }
+  
+  header h1 {
+    font-size: 2.5rem;
+    color: #ffdf00; /* Yellow star from flag */
+  }
+  
+  .subtitle {
+    font-style: italic;
+    color: #fff;
+    margin-top: 0.5rem;
+  }
+  
+  /* Sections */
+  section {
+    margin-bottom: 2rem;
+    padding: 1rem;
+    background: rgba(255, 223, 0, 0.1); /* Yellow tint */
+    border-left: 6px solid #ffdf00;
+    border-radius: 8px;
+  }
+  
+  h2 {
+    color: #ffdf00;
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+  }
+  
+  ul, ol {
+    margin-left: 1.5rem;
+  }
+  
+  li {
+    margin-bottom: 0.5rem;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: #ffdf00;
+    margin-top: 2rem;
+    border-top: 2px solid #ffdf00;
+  }
+  
+  /* Responsive */
+  @media (max-width: 600px) {
+    body {
+      padding: 10px;
+    }
+  
+    header h1 {
+      font-size: 2rem;
+    }
+  
+    h2 {
+      font-size: 1.3rem;
+    }
+  }
+  
